@@ -2,12 +2,12 @@ a=float(input())
 b=float(input())
 c=input()
 if(c=='+'):
-    print(int(a+b))
+    print(a+b)
 elif(c=='-'):
-    print(int(a-b))
+    print(a-b)
 elif(c=='*'):
-    print(int(a*b))
+    print(a*b)
 elif(c=='/'):
-    print(round(a/b))
+    print(a/b)
 else:
     print("invalid argument")
